@@ -1,0 +1,4 @@
+Model,Accuracy
+Decision Tree,0.9666666666666667
+KNN,0.9333333333333333
+Random Forest,0.9
